@@ -1,4 +1,8 @@
 <p align="center">
+  <strong>English</strong> · <a href="README.pt-BR.md">Português (Brasil)</a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/mavis-logo-on-dark.png">
     <img src="assets/mavis-logo-on-light.png" alt="Mavis" width="320">
